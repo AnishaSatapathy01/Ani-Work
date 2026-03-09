@@ -5,7 +5,6 @@ from sqlalchemy.orm import relationship
 
 
 
-
 class Playlist(Base):
 
     __tablename__ = "playlists"
@@ -14,6 +13,7 @@ class Playlist(Base):
     name = Column(String(255))
 
     songs = relationship("Song", back_populates="playlist")
+
 
 
 class Song(Base):
