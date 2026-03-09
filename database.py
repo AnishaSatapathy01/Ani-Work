@@ -6,9 +6,9 @@ DATABASE_URL = "mysql+pymysql://root:@localhost/playlist_db"
 engine = create_engine(DATABASE_URL)
 
 SessionLocal = sessionmaker(
-    autocommit=False,
-    autoflush=False,
-    bind=engine
+autocommit=False,
+autoflush=False,
+bind=engine
 )
 
 Base = declarative_base()
